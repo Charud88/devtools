@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/banner.png" alt="Digit88 DevTools — 83 developer tools that run offline in your browser" width="100%">
+  <img src="banner.png" alt="Digit88 DevTools — 83 developer tools that run offline in your browser" width="100%">
 </p>
 
 <p align="center">
@@ -228,20 +228,20 @@ python3 -m http.server 8080   # then open http://localhost:8080
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/images/home.png" alt="Home page with search, stats and categories"><br><sub><b>Home:</b> search, shortcuts and all categories.</sub></td>
-    <td width="50%"><img src="docs/images/category.png" alt="Category page with featured tools and filters"><br><sub><b>Category page:</b> featured tools, sorting and “works with” filters.</sub></td>
+    <td width="50%"><img src="home.png" alt="Home page with search, stats and categories"><br><sub><b>Home:</b> search, shortcuts and all categories.</sub></td>
+    <td width="50%"><img src="category.png" alt="Category page with featured tools and filters"><br><sub><b>Category page:</b> featured tools, sorting and “works with” filters.</sub></td>
   </tr>
   <tr>
-    <td><img src="docs/images/json-studio.png" alt="JSON Studio formatting and tree view"><br><sub><b>JSON Studio:</b> format, validate (with exact line and column), and tree view.</sub></td>
-    <td><img src="docs/images/search.png" alt="Command palette search"><br><sub><b>Search everything</b> with <kbd>Ctrl</kbd>/<kbd>⌘</kbd> <kbd>K</kbd>.</sub></td>
+    <td><img src="json-studio.png" alt="JSON Studio formatting and tree view"><br><sub><b>JSON Studio:</b> format, validate (with exact line and column), and tree view.</sub></td>
+    <td><img src="search.png" alt="Command palette search"><br><sub><b>Search everything</b> with <kbd>Ctrl</kbd>/<kbd>⌘</kbd> <kbd>K</kbd>.</sub></td>
   </tr>
   <tr>
-    <td><img src="docs/images/dark-diff.png" alt="Diff Checker in dark theme"><br><sub><b>Dark theme:</b> side-by-side Diff Checker.</sub></td>
-    <td><img src="docs/images/dark-totp.png" alt="2FA code generator with QR code"><br><sub><b>2FA (TOTP):</b> live codes and a setup QR code.</sub></td>
+    <td><img src="dark-diff.png" alt="Diff Checker in dark theme"><br><sub><b>Dark theme:</b> side-by-side Diff Checker.</sub></td>
+    <td><img src="dark-totp.png" alt="2FA code generator with QR code"><br><sub><b>2FA (TOTP):</b> live codes and a setup QR code.</sub></td>
   </tr>
 </table>
 
-<p align="center"><img src="docs/images/mobile.png" alt="Mobile layout: home, category and tool" width="80%"><br><sub>Mobile layout with bottom navigation.</sub></p>
+<p align="center"><img src="mobile.png" alt="Mobile layout: home, category and tool" width="80%"><br><sub>Mobile layout with bottom navigation.</sub></p>
 
 ## Keyboard shortcuts
 
@@ -276,7 +276,7 @@ js/store.js · ui.js        Favourites/recent/settings, and shared helpers (copy
 tools/<category>/<id>.js   One file per tool, loaded only when it is opened
 vendor/                    Pinned third-party libraries plus d88-*.js shared helpers
 tests/smoke_all.py         Opens every tool offline at desktop and phone size
-docs/images/               README images
+               README images
 ```
 
 The site deliberately uses plain `<script>` tags and `#/` routes rather than ES modules or `fetch`, because browsers block those when a page is opened directly from disk. That is what lets it run offline from a ZIP.

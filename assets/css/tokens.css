@@ -1,0 +1,139 @@
+/* ==========================================================================
+   Digit88 DevTools — design tokens
+   Source: Digit88 Design Sheet (measured from digit88.com, Dec 2026).
+   Change brand values here; everything else reads these variables.
+   ========================================================================== */
+
+:root {
+  /* ---- Brand palette (from the design sheet) ---- */
+  --d88-ink-900: #060606;
+  --d88-ink-800: #121212;
+  --d88-card-dark: #1c1a1a;
+  --d88-slate-900: #1e293b;
+  --d88-slate-500: #67768e;
+  --d88-teal-700: #35555e;
+  --d88-forest-950: #09201a;
+  --d88-forest-990: #051310;
+  --d88-forest-800: #162d2d;
+  --d88-orange-700: #cf3403;   /* small text accents (5.1:1 on white) */
+  --d88-orange-500: #ff5519;   /* display sizes ≥24px, or on dark grounds */
+  --d88-green-600: #249745;    /* large stat numerals only */
+  --d88-sage-500: #4c956c;
+  --d88-mint-200: #b7d5c4;
+  --d88-sand-200: #e3e0d2;
+  --d88-taupe-200: #ded5c9;
+  --d88-fog-300: #aebbbf;
+  --d88-cream-200: #efe7c5;
+  --d88-cream-50: #fffefa;
+  --d88-surface-alt: #f5f6f8;
+  --d88-mint-50: #eef5f1;
+  --d88-white: #ffffff;
+  --d88-snow-100: #faf4f4;
+
+  /* ---- Type ---- */
+  --font-display: "Red Hat Display", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-text: "Red Hat Text", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "Red Hat Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  --fs-hero: 52px;    --lh-hero: 1.4;
+  --fs-h1: 40px;      --lh-h1: 1.3;
+  --fs-h2: 36px;      --lh-h2: 1.3;
+  --fs-h3: 22px;      --lh-h3: 1.45;
+  --fs-lead: 20px;    --lh-lead: 1.65;
+  --fs-body: 16px;    --lh-body: 1.6;   /* app UI body; the sheet's 18px is used for lead copy */
+  --fs-small: 14px;
+  --fs-eyebrow: 14px;
+  --fs-nav: 15px;
+  --fs-code: 14px;
+
+  /* ---- Spacing (sheet values + an app-scale for dense UI) ---- */
+  --sp-4: 4px; --sp-8: 8px; --sp-10: 10px; --sp-12: 12px; --sp-15: 15px; --sp-16: 16px;
+  --sp-20: 20px; --sp-25: 25px; --sp-32: 32px; --sp-40: 40px; --sp-50: 50px;
+  --sp-64: 64px; --sp-80: 80px; --sp-100: 100px;
+
+  /* ---- Radius ---- */
+  --radius-sm: 8px;
+  --radius-md: 20px;
+  --radius-card: 21px;
+  --radius-xl: 48px;
+  --radius-feature: 60px;
+  --radius-pill: 50px;
+  --radius-input: 12px;
+
+  /* ---- Layout ---- */
+  --container: 1200px;
+  --sidebar-w: 296px;
+  --topbar-h: 68px;
+
+  /* ---- Motion ---- */
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  --dur: 160ms;
+}
+
+/* ---- Semantic roles: light theme (default) ---- */
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+  --bg: var(--d88-white);
+  --bg-alt: var(--d88-surface-alt);
+  --surface: var(--d88-white);
+  --surface-2: var(--d88-surface-alt);
+  --surface-sunken: #eef0f3;
+  --border: #e2e5ea;
+  --border-strong: #cdd3db;
+  --text: var(--d88-ink-900);
+  --text-2: var(--d88-teal-700);
+  --text-3: #5b6b80;              /* slate, nudged to 5.2:1 on white & surface-alt */
+  --heading: var(--d88-ink-900);
+  --accent-text: var(--d88-orange-700);
+  --accent-display: var(--d88-orange-500);
+  --focus: var(--d88-orange-700);
+  --btn-primary-bg: var(--d88-ink-800);
+  --btn-primary-fg: var(--d88-white);
+  --btn-secondary-bg: var(--d88-sand-200);
+  --btn-secondary-fg: var(--d88-teal-700);
+  --code-bg: #f7f8fa;
+  --success: #1d7a39;
+  --danger: #b42318;
+  --selection: rgba(255, 85, 25, .18);
+
+  /* tile fills (soft neutrals band) */
+  --tile-1: var(--d88-sand-200);
+  --tile-2: var(--d88-mint-200);
+  --tile-3: var(--d88-taupe-200);
+  --tile-4: var(--d88-fog-300);
+  --tile-ink: var(--d88-forest-950);
+}
+
+/* ---- Dark theme: built from the forest greens ---- */
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: var(--d88-forest-990);
+  --bg-alt: #071915;
+  --surface: var(--d88-forest-950);
+  --surface-2: #0d2a22;
+  --surface-sunken: #04100d;
+  --border: #1b3a31;
+  --border-strong: #2a5146;
+  --text: var(--d88-cream-50);
+  --text-2: #c9d4d0;
+  --text-3: var(--d88-fog-300);
+  --heading: var(--d88-cream-50);
+  --accent-text: var(--d88-orange-500);   /* orange-700 fails on dark grounds */
+  --accent-display: var(--d88-orange-500);
+  --focus: var(--d88-orange-500);
+  --btn-primary-bg: var(--d88-orange-500);
+  --btn-primary-fg: var(--d88-ink-900);
+  --btn-secondary-bg: #16362d;
+  --btn-secondary-fg: var(--d88-cream-50);
+  --code-bg: #04100d;
+  --success: #5cc47e;
+  --danger: #ff7a6b;
+  --selection: rgba(255, 85, 25, .30);
+
+  --tile-1: #2a2a22;
+  --tile-2: #173a2c;
+  --tile-3: #2e2822;
+  --tile-4: #1f2f33;
+  --tile-ink: var(--d88-cream-50);
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Digit88 DevTools</title>
+  <meta name="description" content="Digit88 DevTools — offline developer utilities that run entirely in your browser.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/nav.css">
+  <link rel="stylesheet" href="assets/css/tool.css">
+  <!-- Plain scripts (not modules) so the site works when opened straight from disk. -->
+  <script src="js/icons.js"></script>
+  <script src="js/registry.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/tool-kit.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/router.js"></script>
+  <script src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="Tools">
+      <a class="sidebar__brand" href="#/" aria-label="Digit88 DevTools home">
+        <img class="sidebar__logo" src="assets/img/digit88-logo-dark.png" alt="Digit88" width="95" height="28">
+        <span class="sidebar__product">DevTools</span>
+      </a>
+      <div class="sidebar__local"><span class="offline-dot" aria-hidden="true"></span>Local · works offline</div>
+      <nav class="sidebar__nav" id="sidebar-nav" aria-label="Tool categories"></nav>
+      <div class="sidebar__foot" id="sidebar-foot"></div>
+    </aside>
+    <div class="scrim" id="scrim"></div>
+
+    <div class="main">
+      <header class="topbar">
+        <a class="topbar__brand" href="#/" aria-label="Digit88 DevTools home">
+          <img src="assets/img/mark.svg" alt="Digit88" width="24" height="29">
+        </a>
+        <button class="topsearch" id="topsearch" type="button" aria-label="Search everything">
+          <span class="topsearch__icon" id="topsearch-icon"></span>
+          <span class="topsearch__ph">Search everything</span>
+          <span class="kbd" id="topsearch-kbd">Ctrl K</span>
+        </button>
+        <nav class="topnav" id="topnav" aria-label="Quick links"></nav>
+        <div class="topbar__actions">
+          <button class="icon-btn" id="theme-btn" type="button" aria-label="Switch theme"></button>
+          <a class="icon-btn" id="settings-btn" href="#/settings" aria-label="Settings" title="Settings"></a>
+        </div>
+      </header>
+
+      <main class="content" id="main" tabindex="-1">
+        <div id="view"></div>
+      </main>
+
+      <footer class="site-foot" id="site-foot"></footer>
+    </div>
+  </div>
+
+  <nav class="bottombar" id="bottombar" aria-label="Mobile navigation"></nav>
+  <noscript><p style="padding:24px">Digit88 DevTools needs JavaScript turned on.</p></noscript>
+</body>
+</html>
